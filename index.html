@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>YAY! It's BOGO - Buy One Get One Offer</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Main Offer Card -->
+        <div class="offer-card">
+            <!-- Header -->
+            <header class="offer-header">
+                <h1 class="offer-title">YAY! It's BOGO</h1>
+            </header>
+
+            <!-- Offer Options -->
+            <div class="offer-options">
+
+                <!-- Option 1: 1 Unit -->
+                <div class="offer-box" data-option="1">
+                    <label class="offer-label">
+                        <input type="radio" name="offer" value="1" class="offer-radio">
+                        <div class="offer-content">
+                            <div class="offer-info">
+                                <div class="offer-unit">
+                                    <span class="unit-number">1 Unit</span>
+                                    <span class="discount-badge">10% Off</span>
+                                </div>
+                                <div class="offer-details">
+                                    <p class="standard-price">Standard Price</p>
+                                </div>
+                            </div>
+                            <div class="offer-pricing">
+                                <span class="current-price">$10.00 USD</span>
+                                <span class="original-price">$24.00 USD</span>
+                            </div>
+                        </div>
+                    </label>
+                </div>
+
+                <!-- Option 2: 2 Unit - MOST POPULAR (Expandable) -->
+                <div class="offer-box most-popular" data-option="2">
+                    <span class="popular-badge">MOST POPULAR</span>
+                    <label class="offer-label">
+                        <input type="radio" name="offer" value="2" class="offer-radio" checked>
+                        <div class="offer-content">
+                            <div class="offer-info">
+                                <div class="offer-unit">
+                                    <span class="unit-number">2 Unit</span>
+                                    <span class="discount-badge">20% Off</span>
+                                </div>
+                            </div>
+                            <div class="offer-pricing">
+                                <span class="current-price">$18.00 USD</span>
+                                <span class="original-price">$24.00 USD</span>
+                            </div>
+                        </div>
+                    </label>
+
+                    <!-- Expandable Options Section -->
+                    <div class="expandable-options">
+                        <div class="options-row">
+                            <div class="option-group">
+                                <label class="option-label">#1</label>
+                                <div class="dropdown-group">
+                                    <div class="dropdown-wrapper">
+                                        <label class="dropdown-label">Size</label>
+                                        <select class="custom-select size-select">
+                                            <option value="S" selected>S</option>
+                                            <option value="M">M</option>
+                                            <option value="L">L</option>
+                                            <option value="XL">XL</option>
+                                        </select>
+                                    </div>
+                                    <div class="dropdown-wrapper">
+                                        <label class="dropdown-label">Colour</label>
+                                        <select class="custom-select color-select">
+                                            <option value="Black" selected>Black</option>
+                                            <option value="White">White</option>
+                                            <option value="Red">Red</option>
+                                            <option value="Blue">Blue</option>
+                                        </select>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="options-row">
+                            <div class="option-group">
+                                <label class="option-label">#2</label>
+                                <div class="dropdown-group">
+                                    <div class="dropdown-wrapper">
+                                        <label class="dropdown-label">Size</label>
+                                        <select class="custom-select size-select">
+                                            <option value="S" selected>S</option>
+                                            <option value="M">M</option>
+                                            <option value="L">L</option>
+                                            <option value="XL">XL</option>
+                                        </select>
+                                    </div>
+                                    <div class="dropdown-wrapper">
+                                        <label class="dropdown-label">Colour</label>
+                                        <select class="custom-select color-select">
+                                            <option value="Colour" selected>Colour</option>
+                                            <option value="Black">Black</option>
+                                            <option value="White">White</option>
+                                            <option value="Red">Red</option>
+                                            <option value="Blue">Blue</option>
+                                        </select>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Option 3: 3 Unit -->
+                <div class="offer-box" data-option="3">
+                    <label class="offer-label">
+                        <input type="radio" name="offer" value="3" class="offer-radio">
+                        <div class="offer-content">
+                            <div class="offer-info">
+                                <div class="offer-unit">
+                                    <span class="unit-number">3 Unit</span>
+                                    <span class="discount-badge">30% Off</span>
+                                </div>
+                            </div>
+                            <div class="offer-pricing">
+                                <span class="current-price">$24.00 USD</span>
+                                <span class="original-price">$24.00 USD</span>
+                            </div>
+                        </div>
+                    </label>
+                </div>
+
+            </div>
+
+            <!-- Footer Section -->
+            <div class="offer-footer">
+                <div class="delivery-info">
+                    <span class="free-delivery">Free Delivery</span>
+                </div>
+                <div class="total-price">
+                    <span>Total : <span class="total-amount">$18.00 USD</span></span>
+                </div>
+            </div>
+
+            <!-- Add to Cart Button -->
+            <button class="add-to-cart-btn">
+                <span class="btn-icon">+</span> Add to Cart
+            </button>
+
+            <!-- Powered By Footer -->
+            <div class="powered-by">
+                <span>@ Powered by Pumper</span>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

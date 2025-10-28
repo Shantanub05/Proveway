@@ -1,0 +1,460 @@
+/* ================================
+   CSS Reset & Base Styles
+   ================================ */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen', 'Ubuntu', 'Cantarell', sans-serif;
+    background-color: #1a1a1a;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    line-height: 1.6;
+}
+
+/* ================================
+   Container & Card
+   ================================ */
+.container {
+    width: 100%;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.offer-card {
+    background: #ffffff;
+    border-radius: 8px;
+    padding: 30px 25px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+
+/* ================================
+   Header
+   ================================ */
+.offer-header {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.offer-title {
+    font-size: 28px;
+    font-weight: 600;
+    color: #ff6b9d;
+    letter-spacing: 0.5px;
+}
+
+/* ================================
+   Offer Options Container
+   ================================ */
+.offer-options {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    margin-bottom: 20px;
+}
+
+/* ================================
+   Offer Box Styles
+   ================================ */
+.offer-box {
+    position: relative;
+    border: 2px solid #e5e5e5;
+    border-radius: 8px;
+    padding: 18px 20px;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.offer-box:hover {
+    border-color: #ffb3cc;
+}
+
+/* Selected state */
+.offer-box.selected {
+    border-color: #ff6b9d;
+    background-color: #fff9fc;
+}
+
+/* Most Popular Badge */
+.popular-badge {
+    position: absolute;
+    top: -12px;
+    right: 20px;
+    background: #ff6b9d;
+    color: #ffffff;
+    font-size: 11px;
+    font-weight: 600;
+    padding: 5px 12px;
+    border-radius: 20px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+/* ================================
+   Offer Label & Content
+   ================================ */
+.offer-label {
+    display: flex;
+    align-items: flex-start;
+    cursor: pointer;
+    width: 100%;
+}
+
+.offer-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    gap: 15px;
+}
+
+/* ================================
+   Radio Button Styles
+   ================================ */
+.offer-radio {
+    appearance: none;
+    width: 20px;
+    height: 20px;
+    border: 2px solid #d1d1d1;
+    border-radius: 50%;
+    margin-right: 15px;
+    margin-top: 2px;
+    cursor: pointer;
+    position: relative;
+    flex-shrink: 0;
+    transition: all 0.2s ease;
+}
+
+.offer-radio:checked {
+    border-color: #ff6b9d;
+    background-color: #ffffff;
+}
+
+.offer-radio:checked::after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 10px;
+    height: 10px;
+    background-color: #ff6b9d;
+    border-radius: 50%;
+}
+
+/* ================================
+   Offer Info Section
+   ================================ */
+.offer-info {
+    flex: 1;
+}
+
+.offer-unit {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 5px;
+}
+
+.unit-number {
+    font-size: 16px;
+    font-weight: 600;
+    color: #333333;
+}
+
+.discount-badge {
+    background-color: #ff4757;
+    color: #ffffff;
+    font-size: 11px;
+    font-weight: 600;
+    padding: 3px 8px;
+    border-radius: 4px;
+}
+
+.standard-price {
+    font-size: 13px;
+    color: #666666;
+}
+
+/* ================================
+   Pricing Section
+   ================================ */
+.offer-pricing {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 2px;
+}
+
+.current-price {
+    font-size: 18px;
+    font-weight: 700;
+    color: #333333;
+}
+
+.original-price {
+    font-size: 13px;
+    color: #999999;
+    text-decoration: line-through;
+}
+
+/* ================================
+   Expandable Options Section
+   ================================ */
+.expandable-options {
+    margin-top: 15px;
+    padding-top: 15px;
+    border-top: 1px solid #e5e5e5;
+    max-height: 0;
+    overflow: hidden;
+    opacity: 0;
+    transition: max-height 0.4s ease, opacity 0.4s ease, margin-top 0.4s ease, padding-top 0.4s ease;
+}
+
+.offer-box.selected .expandable-options {
+    max-height: 300px;
+    opacity: 1;
+}
+
+.offer-box:not(.selected) .expandable-options {
+    margin-top: 0;
+    padding-top: 0;
+    border-top: none;
+}
+
+.options-row {
+    margin-bottom: 15px;
+}
+
+.options-row:last-child {
+    margin-bottom: 0;
+}
+
+.option-group {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.option-label {
+    font-size: 14px;
+    font-weight: 600;
+    color: #333333;
+    min-width: 25px;
+}
+
+/* ================================
+   Dropdown Styles
+   ================================ */
+.dropdown-group {
+    display: flex;
+    gap: 15px;
+    flex: 1;
+}
+
+.dropdown-wrapper {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.dropdown-label {
+    font-size: 12px;
+    font-weight: 500;
+    color: #666666;
+}
+
+.custom-select {
+    width: 100%;
+    padding: 8px 30px 8px 12px;
+    border: 1px solid #d1d1d1;
+    border-radius: 6px;
+    font-size: 14px;
+    color: #333333;
+    background-color: #ffffff;
+    cursor: pointer;
+    appearance: none;
+    background-image: url("data:image/svg+xml,%3Csvg width='12' height='8' viewBox='0 0 12 8' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M1 1L6 6L11 1' stroke='%23666666' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 10px center;
+    transition: border-color 0.2s ease;
+}
+
+.custom-select:hover {
+    border-color: #ff6b9d;
+}
+
+.custom-select:focus {
+    outline: none;
+    border-color: #ff6b9d;
+    box-shadow: 0 0 0 3px rgba(255, 107, 157, 0.1);
+}
+
+/* ================================
+   Footer Section
+   ================================ */
+.offer-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 0;
+    border-bottom: 1px solid #e5e5e5;
+}
+
+.free-delivery {
+    font-size: 15px;
+    color: #ff6b9d;
+    font-weight: 500;
+}
+
+.total-price {
+    font-size: 15px;
+    color: #333333;
+    font-weight: 500;
+}
+
+.total-amount {
+    font-weight: 700;
+    color: #333333;
+}
+
+/* ================================
+   Add to Cart Button
+   ================================ */
+.add-to-cart-btn {
+    width: 100%;
+    background-color: #ff6b9d;
+    color: #ffffff;
+    border: none;
+    border-radius: 6px;
+    padding: 15px 20px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    margin-top: 20px;
+    transition: background-color 0.3s ease, transform 0.1s ease;
+}
+
+.add-to-cart-btn:hover {
+    background-color: #ff5589;
+}
+
+.add-to-cart-btn:active {
+    transform: scale(0.98);
+}
+
+.btn-icon {
+    font-size: 20px;
+    font-weight: 400;
+}
+
+/* ================================
+   Powered By Footer
+   ================================ */
+.powered-by {
+    text-align: center;
+    margin-top: 15px;
+    font-size: 12px;
+    color: #999999;
+    font-style: italic;
+}
+
+/* ================================
+   Responsive Design
+   ================================ */
+
+/* Tablet */
+@media (max-width: 768px) {
+    .offer-card {
+        padding: 25px 20px;
+    }
+
+    .offer-title {
+        font-size: 24px;
+    }
+
+    .offer-content {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+    }
+
+    .offer-pricing {
+        align-items: flex-start;
+    }
+
+    .dropdown-group {
+        flex-direction: column;
+        gap: 12px;
+    }
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+    body {
+        padding: 15px;
+    }
+
+    .offer-card {
+        padding: 20px 15px;
+    }
+
+    .offer-title {
+        font-size: 22px;
+    }
+
+    .offer-box {
+        padding: 15px;
+    }
+
+    .unit-number {
+        font-size: 15px;
+    }
+
+    .current-price {
+        font-size: 16px;
+    }
+
+    .popular-badge {
+        font-size: 10px;
+        padding: 4px 10px;
+        top: -10px;
+        right: 15px;
+    }
+
+    .option-group {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+    }
+
+    .option-label {
+        font-weight: 700;
+    }
+
+    .dropdown-group {
+        width: 100%;
+    }
+
+    .add-to-cart-btn {
+        padding: 14px 18px;
+        font-size: 15px;
+    }
+
+    .offer-footer {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 8px;
+    }
+}
